@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Ôn bài Pháp luật đại cương: cấu trúc quy phạm pháp luật">
+  <title>Ôn bài</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,500;0,600;0,700;1,500&family=Be+Vietnam+Pro:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="wrap">
+    <header class="masthead">
+      <p class="kicker">Pháp luật đại cương</p>
+      <h1>Ôn bài</h1>
+      <p class="sub">Cấu trúc quy phạm pháp luật: Giả định, Quy định, Chế tài</p>
+    </header>
+
+    <section id="home" class="screen">
+      <div class="modes">
+        <button class="mode" type="button" data-mode="random">
+          <span class="num">10</span>
+          <span class="name">Random</span>
+          <span class="desc">Bốc thăm ngẫu nhiên 10 câu từ bộ 50 câu</span>
+        </button>
+        <button class="mode" type="button" data-mode="all">
+          <span class="num">50</span>
+          <span class="name">Ôn hết</span>
+          <span class="desc">Làm lần lượt toàn bộ 50 câu</span>
+        </button>
+      </div>
+
+      <article class="guide">
+        <h2>Cách nhận biết các bộ phận</h2>
+        <div class="ggrid">
+          <div class="gcard">
+            <h3>Giả định</h3>
+            <p>Hoàn cảnh, điều kiện và chủ thể chịu sự tác động của quy phạm. Hỏi: ai, khi nào, trong điều kiện nào?</p>
+          </div>
+          <div class="gcard">
+            <h3>Quy định</h3>
+            <p>Quy tắc xử sự bắt buộc: được làm, không được làm hoặc phải làm khi ở vào hoàn cảnh đã nêu.</p>
+          </div>
+          <div class="gcard">
+            <h3>Chế tài</h3>
+            <p>Biện pháp tác động bất lợi Nhà nước áp dụng với người không thực hiện đúng quy định.</p>
+          </div>
+        </div>
+        <p class="note">Không phải điều luật nào cũng ghi đủ ba bộ phận. Các quy định hình sự và xử phạt thường ngầm hiểu là cấm, còn chế tài của Hiến pháp, Dân sự, Lao động hay Hôn nhân thường nằm ở điều luật khác.</p>
+      </article>
+    </section>
+
+    <section id="quiz" class="screen hidden">
+      <div class="qbar">
+        <span id="qcount"></span>
+        <div class="track"><div id="fill"></div></div>
+        <button id="quit" class="ghost" type="button">Thoát</button>
+      </div>
+      <p id="qref" class="ref"></p>
+      <p id="qtopic" class="topic"></p>
+      <p class="prompt">Kéo từng thẻ vào đúng bộ phận của quy phạm. Có thể chọn thẻ rồi bấm vào ô.</p>
+      <div id="slots" class="slots"></div>
+      <div id="bank" class="bank"></div>
+      <div id="feedback" class="feedback hidden">
+        <h3 id="fb-title"></h3>
+        <div id="fb-body"></div>
+      </div>
+      <div class="actions">
+        <button id="next" class="primary hidden" type="button"></button>
+      </div>
+    </section>
+
+    <section id="result" class="screen hidden">
+      <div class="result">
+        <div id="score" class="score"></div>
+        <p id="pct" class="pct"></p>
+        <p id="msg" class="msg"></p>
+        <div id="wrong" class="wrong"></div>
+        <div class="actions">
+          <button id="again" class="primary" type="button">Làm lại</button>
+          <button id="home-btn" class="ghost" type="button">Về trang chủ</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
